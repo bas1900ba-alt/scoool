@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة المعلمين - مدرسة الاشخرة للتعليم الأساسي</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-circle">مدرسة الاشخرة</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="achievements.html">ملف الإنجاز</a></li>
+                <li><a href="school-info.html">معلومات المدرسة</a></li>
+                <li><a href="behavioral-violations.html">المخالفات السلوكية</a></li>
+                <li><a href="teachers.html">المعلمين</a></li>
+                <li><a href="teacher-evaluation.html">تقييم المعلمين</a></li>
+                <li><a href="#" id="logout">تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>صفحة المعلمين</h1>
+            <p>إدارة بيانات المعلمين وملفاتهم</p>
+        </section>
+        <section class="content">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="البحث عن معلم...">
+                <button id="search-btn">🔍</button>
+            </div>
+            <div class="teacher-form">
+                <h2>بيانات المعلم</h2>
+                <form id="teacher-info-form">
+                    <label for="teacher-name">اسم المعلم:</label>
+                    <input type="text" id="teacher-name" name="teacher-name" required>
+
+                    <label for="employee-number">رقم الوظيفي:</label>
+                    <input type="text" id="employee-number" name="employee-number" required>
+
+                    <label for="specialization">المهنة المدرسية:</label>
+                    <select id="specialization" name="specialization" required>
+                        <option value="">اختر المهنة...</option>
+                        <option value="مديرة مدرسة">مديرة مدرسة</option>
+                        <option value="مساعدة مديرة">مساعدة مديرة</option>
+                        <option value="أخصائي اجتماعي">أخصائي اجتماعي</option>
+                        <option value="أخصائي انظمة">أخصائي انظمة</option>
+                        <option value="أخصائي انشطة المدرسية">أخصائي انشطة المدرسية</option>
+                        <option value="أخصائي مصادر تعلم">أخصائي مصادر تعلم</option>
+                        <option value="أخصائي توجية مهني">أخصائي توجية مهني</option>
+                        <option value="منسق شون المدرسية">منسق شون المدرسية</option>
+                        <option value="معلم اول">معلم اول</option>
+                        <option value="معلم">معلم</option>
+                    </select>
+
+                    <button type="submit">حفظ البيانات</button>
+                </form>
+
+            </div>
+            <div class="edit-teacher">
+                <h2>تعديل معلم محفوظ</h2>
+                <div class="edit-teacher-form">
+                    <div class="form-group">
+                        <label for="edit-teacher-select">اختر المعلم:</label>
+                        <select id="edit-teacher-select">
+                            <option value="">اختر معلم للتعديل...</option>
+                            <!-- المعلمين ستُضاف هنا -->
+                        </select>
+                    </div>
+                    <div class="button-group">
+                        <button id="edit-btn" class="btn-edit">تعديل</button>
+                        <button id="delete-btn" class="btn-delete">حذف</button>
+                    </div>
+                </div>
+            </div>
+            <div class="saved-teachers">
+                <h2>المعلمين المحفوظين</h2>
+                <table id="teachers-table">
+                    <thead>
+                        <tr>
+                            <th>رقم الوظيفي</th>
+                            <th>اسم المعلم</th>
+                            <th>المهنة المدرسية</th>
+                        </tr>
+                    </thead>
+                    <tbody id="teachers-tbody">
+                        <!-- البيانات ستُضاف هنا -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="file-upload">
+>>>>>>> REPLACE
+</diff>
+</apply_diff>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

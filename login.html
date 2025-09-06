@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - مدرسة الاشخرة للتعليم الأساسي</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>تسجيل الدخول إلى الموقع المدرسي</h1>
+        <form id="login-form">
+            <label for="username">اسم المستخدم:</label>
+            <input type="text" id="username" name="username" required>
+            <label for="password">كلمة المرور:</label>
+            <input type="password" id="password" name="password" required>
+            <button type="submit">دخول</button>
+        </form>
+        <p id="error-message" style="color: red; display: none;">اسم المستخدم أو كلمة المرور غير صحيحة</p>
+        <div class="login-links">
+            <a href="#" id="register-link">إنشاء حساب جديد</a> |
+            <a href="#" id="forgot-password-link">نسيت كلمة المرور؟</a> |
+            <a href="admin-login.html">دخول المدير</a>
+        </div>
+        <div id="register-form" style="display: none;">
+            <h2>إنشاء حساب جديد</h2>
+            <form id="register-form-element">
+                <label for="new-username">اسم المستخدم:</label>
+                <input type="text" id="new-username" name="new-username" required>
+                <label for="new-password">كلمة المرور:</label>
+                <input type="password" id="new-password" name="new-password" required>
+                <label for="confirm-password">تأكيد كلمة المرور:</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+                <button type="submit">إنشاء الحساب</button>
+            </form>
+            <p id="register-error" style="color: red; display: none;"></p>
+        </div>
+        <div id="forgot-password-form" style="display: none;">
+            <h2>إعادة تعيين كلمة المرور</h2>
+            <form id="forgot-password-form-element">
+                <label for="reset-username">اسم المستخدم:</label>
+                <input type="text" id="reset-username" name="reset-username" required>
+                <button type="submit">إرسال رابط إعادة التعيين</button>
+            </form>
+            <p id="forgot-error" style="color: red; display: none;"></p>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

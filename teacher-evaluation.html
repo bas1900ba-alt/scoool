@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقييم المعلمين - مدرسة الاشخرة للتعليم الأساسي</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-circle">مدرسة الاشخرة</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="achievements.html">ملف الإنجاز</a></li>
+                <li><a href="school-info.html">معلومات المدرسة</a></li>
+                <li><a href="behavioral-violations.html">المخالفات السلوكية</a></li>
+                <li><a href="teachers.html">المعلمين</a></li>
+                <li><a href="teacher-evaluation.html">تقييم المعلمين</a></li>
+                <li><a href="#" id="login-icon" title="تسجيل الدخول"><i class="fas fa-sign-in-alt"></i></a></li>
+                <li><a href="#" id="logout" title="تسجيل الخروج"><i class="fas fa-sign-out-alt"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>تقييم المعلمين</h1>
+            <p>تقييم أداء المعلمين وملفاتهم</p>
+        </section>
+        <section class="content">
+            <div class="evaluation-form">
+                <h2>نموذج تقييم المعلم</h2>
+                <form id="teacher-evaluation-form">
+                    <label for="teacher-select">اختر المعلم:</label>
+                    <select id="teacher-select" name="teacher-select" required>
+                        <option value="">اختر معلم...</option>
+                        <!-- المعلمين ستُضاف هنا -->
+                    </select>
+
+                    <label for="evaluation-date">تاريخ التقييم:</label>
+                    <input type="date" id="evaluation-date" name="evaluation-date" required>
+
+                    <label for="performance-rating">تقييم الأداء (1-10):</label>
+                    <input type="number" id="performance-rating" name="performance-rating" min="1" max="10" required>
+
+                    <label for="comments">ملاحظات:</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+
+                    <label for="attachment">إرفاق ملف (PDF أو صورة):</label>
+                    <input type="file" id="attachment" name="attachment" accept=".pdf,image/*">
+
+                    <button type="submit">حفظ التقييم</button>
+                </form>
+            </div>
+            <div class="saved-evaluations">
+                <h2>التقييمات المحفوظة</h2>
+                <div class="search-container">
+                    <input type="text" id="evaluation-search" placeholder="البحث عن اسم المعلم...">
+                    <button id="search-btn" title="بحث"><i class="fas fa-search"></i></button>
+                </div>
+                <table id="evaluations-table">
+                    <thead>
+                        <tr>
+                            <th>اسم المعلم</th>
+                            <th>تاريخ التقييم</th>
+                            <th>تقييم الأداء</th>
+                            <th>ملاحظات</th>
+                            <th>المرفقات</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="evaluations-tbody">
+                        <!-- البيانات ستُضاف هنا -->
+                    </tbody>
+                </table>
+            </div>
+            <iframe id="attachment-viewer" style="display: none; width: 100%; height: 600px; border: 1px solid #ccc; margin-top: 20px;"></iframe>
+            <div id="attachment-message" style="display: none; background-color: #e3f2fd; padding: 15px; border-radius: 8px; margin-top: 20px; border-left: 4px solid #4682b4;">
+                <h3 style="color: #4682b4; margin: 0 0 10px 0;">عرض المرفق</h3>
+                <p style="margin: 0; color: #333;">يمكنك التمرير في الملف والتكبير/التصغير باستخدام أزرار التحكم في المتصفح.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- نافذة منبثقة لعرض تفاصيل التقييم -->
+    <div id="evaluation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>تفاصيل التقييم</h2>
+            <div id="evaluation-details">
+                <!-- التفاصيل ستُضاف هنا -->
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة منبثقة لتسجيل الدخول -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content login-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>تسجيل الدخول</h2>
+            <form id="quick-login-form">
+                <label for="quick-username">اسم المستخدم:</label>
+                <input type="text" id="quick-username" name="quick-username" required>
+                <label for="quick-password">كلمة المرور:</label>
+                <input type="password" id="quick-password" name="quick-password" required>
+                <button type="submit">دخول</button>
+            </form>
+            <p id="quick-login-error" style="color: red; display: none;"></p>
+            <div class="login-links">
+                <a href="admin-login.html">دخول المدير</a> |
+                <a href="login.html">تسجيل الدخول الكامل</a>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كراسة طالب</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>كراسة طالب</h1>
+    </header>
+    <main>
+        <div class="uploader-info">
+            <label for="uploader-name">اسم الشخص الذي يرفع الملفات:</label>
+            <input type="text" id="uploader-name" placeholder="أدخل اسمك" required>
+
+            <label for="uploader-employee-number">رقم الوظيفي:</label>
+            <input type="text" id="uploader-employee-number" placeholder="أدخل رقم الوظيفي" required>
+
+            <label for="uploader-specialization">التخصص:</label>
+            <select id="uploader-specialization" required>
+                <option value="">اختر التخصص...</option>
+                <option value="مديرة مدرسة">مديرة مدرسة</option>
+                <option value="مساعدة مديرة">مساعدة مديرة</option>
+                <option value="أخصائي اجتماعي">أخصائي اجتماعي</option>
+                <option value="أخصائي انظمة">أخصائي انظمة</option>
+                <option value="أخصائي انشطة المدرسية">أخصائي انشطة المدرسية</option>
+                <option value="أخصائي مصادر تعلم">أخصائي مصادر تعلم</option>
+                <option value="أخصائي توجية مهني">أخصائي توجية مهني</option>
+                <option value="منسق شون المدرسية">منسق شون المدرسية</option>
+                <option value="معلم اول">معلم اول</option>
+                <option value="معلم">معلم</option>
+            </select>
+        </div>
+        <div class="upload-approval">
+            <button id="approve-upload-btn" class="approve-btn">موافقة الرفع</button>
+        </div>
+        <div class="boxes-container">
+            <section class="pdf-box">
+                <div class="pdf-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/PDF_file_icon.svg/120px-PDF_file_icon.svg.png" alt="PDF Logo" class="pdf-logo">
+                    <h2>إرفاق ملف PDF</h2>
+                    <p>اضغط على الزر أدناه لإرفاق الملف.</p>
+                    <input type="file" id="pdf-file" accept=".pdf" style="display: none;">
+                    <a href="#" class="download-btn" onclick="document.getElementById('pdf-file').click(); return false;">إرفاق ملف</a>
+                </div>
+            </section>
+            <section class="image-box">
+                <div class="image-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Image_icon.png/120px-Image_icon.png" alt="Image Logo" class="image-logo">
+                    <h2>إرفاق صورة</h2>
+                    <p>اضغط على الزر أدناه لإرفاق الصورة.</p>
+                    <input type="file" id="image-file" accept="image/*" style="display: none;">
+                    <a href="#" class="add-image-btn" onclick="document.getElementById('image-file').click(); return false;">إرفاق صورة</a>
+                </div>
+            </section>
+            <section class="video-box">
+                <div class="video-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Video_icon.svg/120px-Video_icon.svg.png" alt="Video Logo" class="video-logo">
+                    <h2>إرفاق فيديو</h2>
+                    <p>اضغط على الزر أدناه لإرفاق الفيديو.</p>
+                    <input type="file" id="video-file" accept="video/*" style="display: none;">
+                    <a href="#" class="add-video-btn" onclick="document.getElementById('video-file').click(); return false;">إرفاق فيديو</a>
+                </div>
+            </section>
+        </div>
+        <div class="uploaded-files">
+            <h2>الملفات المرفوعة</h2>
+            <ul id="uploaded-files-list"></ul>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

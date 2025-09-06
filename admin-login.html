@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل دخول المدير - مدرسة الاشخرة للتعليم الأساسي</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>تسجيل دخول المدير</h1>
+        <form id="admin-login-form">
+            <label for="admin-username">اسم المستخدم:</label>
+            <input type="text" id="admin-username" name="admin-username" required>
+            <label for="admin-password">كلمة المرور:</label>
+            <input type="password" id="admin-password" name="admin-password" required>
+            <button type="submit">دخول كمدير</button>
+        </form>
+        <p id="admin-error-message" style="color: red; display: none;">اسم المستخدم أو كلمة المرور غير صحيحة</p>
+        <div class="login-links">
+            <a href="login.html">العودة إلى تسجيل الدخول العادي</a>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
